@@ -1,0 +1,17 @@
+Input: 95
+Expected Output: A grade
+
+Input: 88
+Expected Output: B grade
+
+Input: 74
+Expected Output: C grade
+
+Input: 67
+Expected Output: D grade
+
+Input: 55
+Expected Output: Fail
+
+Input: 30
+Expected Output: Fail
