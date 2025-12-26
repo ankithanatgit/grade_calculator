@@ -14,4 +14,9 @@ This is a simple Python program that takes student marks as input and displays t
 ---
 
 ## 📂 Project Structure
+grade-calculator/
+│
+├── grade_calculator.py
+├── README.md
+└── test_cases.txt
 
